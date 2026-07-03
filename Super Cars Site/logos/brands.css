@@ -1,0 +1,598 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    line-height:1.7;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+section{
+    padding:90px 8%;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 4%;
+    background:#000;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+
+/*==========================
+    LOGO
+==========================*/
+
+.logo img{
+    width:110px;
+    height:70px;
+}
+
+/* Dropdown */
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 220px;
+    background: #111;
+    border-radius: 8px;
+    overflow-y: auto;
+    max-height: 350px;
+
+    z-index: 999;
+}
+
+.dropdown-content a{
+    display: block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dropdown-content a:hover{
+    background: red;
+    color: #fff;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/* Scrollbar */
+
+.dropdown-content::-webkit-scrollbar{
+    width: 6px;
+}
+
+.dropdown-content::-webkit-scrollbar-thumb{
+    background: red;
+    border-radius: 10px;
+}
+/*==========================
+    NAVIGATION
+==========================*/
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:17px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:red;
+}
+
+
+/*==========================
+    BUTTONS
+==========================*/
+
+.button-ele{
+    background:red;
+    color:#fff;
+    border:none;
+    padding:12px 25px;
+    margin-left:15px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:15px;
+}
+
+.button-ele:hover{
+    background:#fff;
+    color:#000;
+}
+
+
+/*==========================
+    HAMBURGER
+==========================*/
+
+.hamburger{
+    display:none;
+    font-size:32px;
+    color:#fff;
+    cursor:pointer;
+}
+
+
+.hero{
+    height:100vh;
+    background:url("https://www.usnews.com/cmsmedia/81/4c/ddc428a541f5bf712092529fea63/p90541178-highres-rolls-royce-arcadia-1.jpg");
+    background-size:cover;
+    background-position:top;
+    display:flex;
+    justify-content:end;
+    align-items:top;
+    text-align:end;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:20px;
+    margin-top: 0%;
+    color: #000;
+}
+
+.hero p{
+    color:#0c0c0c;
+    font-size:18px;
+    margin-bottom:30px;
+    font-weight: 900;
+}
+
+.btn{
+    display:inline-block;
+    background:#ff3c00;
+    color:#fff;
+    padding:14px 35px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.btn:hover{
+    background:#fff;
+    color:#000;
+}
+
+
+
+
+
+section h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:60px;
+    position:relative;
+}
+
+section h2::after{
+    content:'';
+    width:90px;
+    height:4px;
+    background:#ff3c00;
+    position:absolute;
+    left:50%;
+    bottom:-15px;
+    transform:translateX(-50%);
+}
+
+
+
+
+
+.brand-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.brand-card{
+    background:#111;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid #222;
+    transition:.4s;
+}
+
+.brand-card:hover{
+    transform:translateY(-10px);
+    border-color:#ff3c00;
+}
+
+.brand-card img{
+    width:150px;
+    height: 110px;
+    border-radius: 10px 10px 10px 10px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.brand-card h3{
+    margin-bottom:10px;
+    font-size:24px;
+}
+
+.brand-card p{
+    color:#bdbdbd;
+    margin-bottom:20px;
+}
+
+.brand-card button{
+    background:#ff3c00;
+    color:#fff;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.brand-card button:hover{
+    background:#fff;
+    color:#000;
+}
+
+
+
+
+
+.overview{
+    background:#0a0a0a;
+}
+
+.overview-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.overview-card{
+    background:#111;
+    padding:35px;
+    border-radius:15px;
+    border-left:4px solid #ff3c00;
+}
+
+.overview-card h3{
+    margin-bottom:15px;
+}
+
+.overview-card p{
+    color:#cfcfcf;
+}
+
+
+
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.stat-box{
+    background:#111;
+    text-align:center;
+    padding:40px;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.stat-box:hover{
+    transform:translateY(-10px);
+}
+
+.stat-box h3{
+    font-size:45px;
+    color:#ff3c00;
+}
+
+.stat-box p{
+    color:#d1d1d1;
+}
+
+
+
+
+.table-wrapper{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#111;
+}
+
+th{
+    background:#ff3c00;
+    color:#fff;
+    padding:18px;
+}
+
+td{
+    padding:18px;
+    text-align:center;
+    border:1px solid #222;
+}
+
+tr:hover{
+    background:#1a1a1a;
+}
+
+
+.why{
+    background:#0a0a0a;
+}
+
+.why-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.why-card{
+    background:#111;
+    padding:35px;
+    text-align:center;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.why-card:hover{
+    transform:translateY(-10px);
+}
+
+.why-card svg{
+    font-size:45px;
+    color:#ff3c00;
+    margin-bottom:20px;
+    height: 50px;
+    width: 50px;
+}
+
+.why-card h3{
+    margin-bottom:15px;
+}
+
+.why-card p{
+    color:#cfcfcf;
+}
+
+
+
+
+.gallery-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.gallery-container img{
+    height:250px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:.5s;
+}
+
+.gallery-container img:hover{
+    transform:scale(1.05);
+}
+
+
+
+
+.cta{
+    text-align:center;
+    background:#111;
+}
+
+.cta h2{
+    margin-bottom:20px;
+}
+
+.cta p{
+    color:#cfcfcf;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+
+/* =====================
+      FOOTER
+===================== */
+
+.footer{
+    background:#0a0a0a;
+    color:#fff;
+    padding:70px 8% 30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.footer-col{
+    flex:1;
+    min-width:220px;
+}
+
+.footer-logo{
+    width:150px;
+    margin-bottom:20px;
+}
+
+.footer-col h3{
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+.footer-col p{
+    color:#ccc;
+    line-height:1.8;
+    margin-bottom:10px;
+}
+
+.footer-col ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-col ul li{
+    margin-bottom:12px;
+}
+
+.footer-col ul li a{
+    color:#ccc;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-col ul li a:hover{
+    color:red;
+    padding-left:6px;
+}
+
+.social-links{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.social-links svg{
+    width:25px;
+    height:25px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.social-links svg:hover{
+    color:red;
+    transform:translateY(-5px);
+}
+
+/* =====================
+      MOBILE
+===================== */
+
+@media (max-width:768px){
+
+    .footer{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .footer-logo{
+        margin:0 auto 20px;
+        display:block;
+    }
+
+    .social-links{
+        justify-content:center;
+    }
+
+}
+.brand-card,
+.overview-card,
+.stat-box,
+.why-card{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    section{
+        padding:70px 5%;
+    }
+
+    section h2{
+        font-size:32px;
+    }
+
+    .gallery-container img{
+        height:220px;
+    }
+}
+
+@media(max-width:480px){
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .btn{
+        padding:12px 25px;
+    }
+}

@@ -1,0 +1,215 @@
+from pathlib import Path
+
+html = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishi Saarthi - Professional Agriculture Portal</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;color:#333}
+header{background:#2e7d32;color:#fff;position:sticky;top:0;padding:15px;z-index:1000}
+nav{display:flex;flex-wrap:wrap;gap:12px}
+nav a{color:#fff;text-decoration:none}
+.hero{padding:120px 20px;text-align:center;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854');background-size:cover;color:#fff}
+section{padding:60px 30px}
+h2{text-align:center;margin-bottom:25px;color:#2e7d32}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{border:1px solid #ddd;border-radius:10px;padding:20px;background:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stat{padding:20px;background:#f1f8e9;border-radius:10px}
+form input,form textarea,form select{width:100%;padding:12px;margin:8px 0}
+button{padding:12px 20px;background:#2e7d32;color:#fff;border:none;border-radius:5px}
+footer{background:#1b5e20;color:#fff;padding:30px;text-align:center}
+@media(max-width:768px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Krishi Saarthi</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#soil">Soil Testing</a>
+<a href="#drone">Drone</a>
+<a href="#products">Products</a>
+<a href="#shop">Shop</a>
+<a href="#training">Training</a>
+<a href="#blog">Blog</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Smart Agriculture Solutions</h1>
+<p>Seeds • Plants • Fertilizers • Pesticides • Soil Testing • Drone Services</p>
+</section>
+
+<section>
+<div class="stats">
+<div class="stat"><h3>5000+</h3><p>Farmers</p></div>
+<div class="stat"><h3>100+</h3><p>Products</p></div>
+<div class="stat"><h3>50+</h3><p>Experts</p></div>
+<div class="stat"><h3>24/7</h3><p>Support</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Professional agriculture portal helping farmers improve productivity through technology, advisory services and quality products.</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">Soil Testing</div>
+<div class="card">Drone Spraying</div>
+<div class="card">Crop Advisory</div>
+<div class="card">Weather Updates</div>
+<div class="card">Market Prices</div>
+<div class="card">Government Schemes</div>
+<div class="card">Farmer Training</div>
+<div class="card">Farm Planning</div>
+</div>
+</section>
+
+<section id="soil">
+<h2>Soil Testing Booking</h2>
+<form>
+<input placeholder="Farmer Name">
+<input placeholder="Mobile Number">
+<input placeholder="Village">
+<select><option>Select Soil Type</option></select>
+<button>Submit Request</button>
+</form>
+</section>
+
+<section id="drone">
+<h2>Drone Services</h2>
+<div class="grid">
+<div class="card"><h3>Drone Spraying</h3></div>
+<div class="card"><h3>Crop Monitoring</h3></div>
+<div class="card"><h3>Field Survey</h3></div>
+<div class="card"><h3>Precision Farming</h3></div>
+</div>
+</section>
+
+<section id="products">
+<h2>Agriculture Products</h2>
+<div class="grid">
+<div class="card">Seeds</div>
+<div class="card">Plants</div>
+<div class="card">Fertilizers</div>
+<div class="card">Pesticides</div>
+<div class="card">Bio Fertilizers</div>
+<div class="card">Organic Inputs</div>
+<div class="card">Farm Equipment</div>
+<div class="card">Irrigation Products</div>
+</div>
+</section>
+
+<section id="shop">
+<h2>Featured Shop</h2>
+<div class="grid">
+<div class="card"><h3>Hybrid Seeds</h3><button>Add to Cart</button></div>
+<div class="card"><h3>Organic Fertilizer</h3><button>Add to Cart</button></div>
+<div class="card"><h3>Crop Protection</h3><button>Add to Cart</button></div>
+<div class="card"><h3>Garden Plants</h3><button>Add to Cart</button></div>
+</div>
+</section>
+
+<section>
+<h2>Crop Advisory</h2>
+<div class="grid">
+<div class="card">Rice Cultivation</div>
+<div class="card">Cotton Cultivation</div>
+<div class="card">Maize Cultivation</div>
+<div class="card">Vegetable Farming</div>
+</div>
+</section>
+
+<section>
+<h2>Weather & Market Updates</h2>
+<div class="grid">
+<div class="card">Weather Forecast</div>
+<div class="card">Market Prices</div>
+</div>
+</section>
+
+<section id="training">
+<h2>Farmer Training Programs</h2>
+<div class="grid">
+<div class="card">Organic Farming</div>
+<div class="card">Drone Usage</div>
+<div class="card">Soil Health</div>
+<div class="card">Water Management</div>
+</div>
+</section>
+
+<section>
+<h2>Government Schemes</h2>
+<div class="grid">
+<div class="card">PM-KISAN</div>
+<div class="card">Crop Insurance</div>
+<div class="card">Subsidy Programs</div>
+</div>
+</section>
+
+<section>
+<h2>Gallery</h2>
+<div class="grid">
+<div class="card">Farm Gallery Image 1</div>
+<div class="card">Farm Gallery Image 2</div>
+<div class="card">Farm Gallery Image 3</div>
+</div>
+</section>
+
+<section id="blog">
+<h2>Latest Agriculture Blog</h2>
+<div class="grid">
+<div class="card">Modern Farming Techniques</div>
+<div class="card">Best Seeds for High Yield</div>
+<div class="card">Drone Farming Benefits</div>
+</div>
+</section>
+
+<section>
+<h2>Testimonials</h2>
+<div class="grid">
+<div class="card">Farmer Review 1</div>
+<div class="card">Farmer Review 2</div>
+<div class="card">Farmer Review 3</div>
+</div>
+</section>
+
+<section>
+<h2>FAQ</h2>
+<div class="card">
+<p><strong>How to book soil testing?</strong> Submit the form above.</p>
+<p><strong>Do you provide drone services?</strong> Yes.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form>
+<input placeholder="Your Name">
+<input placeholder="Phone">
+<input placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button>Send Message</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Krishi Saarthi Professional Agriculture Portal</p>
+</footer>
+
+</body>
+</html>
+"""
+path = "/mnt/data/krishi_saarthi_professional_portal.html"
+Path(path).write_text(html, encoding="utf-8")
+print(path)

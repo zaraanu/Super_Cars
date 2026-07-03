@@ -1,0 +1,747 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    line-height:1.7;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+section{
+    padding:90px 8%;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 4%;
+    background:#000;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+
+/*==========================
+    LOGO
+==========================*/
+
+.logo img{
+    width:110px;
+    height:70px;
+}
+
+/* Dropdown */
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 220px;
+    background: #111;
+    border-radius: 8px;
+    overflow-y: auto;
+    max-height: 350px;
+
+    z-index: 999;
+}
+
+.dropdown-content a{
+    display: block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dropdown-content a:hover{
+    background: red;
+    color: #fff;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/* Scrollbar */
+
+.dropdown-content::-webkit-scrollbar{
+    width: 6px;
+}
+
+.dropdown-content::-webkit-scrollbar-thumb{
+    background: red;
+    border-radius: 10px;
+}
+/*==========================
+    NAVIGATION
+==========================*/
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:17px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:red;
+}
+
+
+/*==========================
+    BUTTONS
+==========================*/
+
+.button-ele{
+    background:red;
+    color:#fff;
+    border:none;
+    padding:12px 25px;
+    margin-left:15px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:15px;
+}
+
+.button-ele:hover{
+    background:#fff;
+    color:#000;
+}
+
+
+/*==========================
+    HAMBURGER
+==========================*/
+
+.hamburger{
+    display:none;
+    font-size:32px;
+    color:#fff;
+    cursor:pointer;
+}
+
+
+.hero{
+    height:80vh;
+   background: url("https://wallpaperaccess.com/full/48831.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+    
+}
+
+.hero-content p{
+    color:#fffefe;
+    margin-bottom:25px;
+    font-weight: 900;
+}
+
+.btn{
+    display:inline-block;
+    background:#e10600;
+    color:white;
+    padding:12px 30px;
+    text-decoration:none;
+    border-radius:5px;
+}
+/* ===========================
+   BRAND LOGO SLIDER
+=========================== */
+
+.brands-slider{
+    width:100%;
+    padding:70px 8%;
+    background:#0f0f0f;
+    text-align:center;
+    overflow:hidden;
+}
+
+.brands-slider h2{
+    color:#fff;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.slider{
+    width:100%;
+    overflow:hidden;
+    position:relative;
+}
+
+.slide-track{
+    display:flex;
+    align-items:center;
+    width:calc(220px * 10);
+    animation:scroll 20s linear infinite;
+}
+
+.slide-track img{
+    width:170px;
+    height:100px;
+    margin:0 25px;
+    object-fit:contain;
+    background:#fff;
+    border-radius:12px;
+    padding:10px;
+    transition:.4s;
+    cursor:pointer;
+}
+
+.slide-track img:hover{
+    transform:scale(1.12);
+    box-shadow:0 0 20px crimson;
+}
+
+@keyframes scroll{
+
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(calc(-220px * 5));
+    }
+
+}
+
+
+/* ===========================
+   FEATURED CAR
+=========================== */
+
+.featured-car{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    padding:90px 8%;
+    background:#181818;
+    color:#fff;
+    flex-wrap:wrap;
+
+}
+
+.featured-image{
+
+    flex:1;
+    min-width:320px;
+
+}
+
+.featured-image img{
+
+    width:100%;
+    border-radius:18px;
+    transition:.5s;
+    box-shadow:0 20px 40px rgba(0,0,0,.5);
+
+}
+
+.featured-image img:hover{
+
+    transform:scale(1.03);
+
+}
+
+.featured-content{
+
+    flex:1;
+    min-width:320px;
+
+}
+
+.featured-content span{
+
+    color:#ff3131;
+    font-size:18px;
+    font-weight:bold;
+    letter-spacing:2px;
+
+}
+
+.featured-content h2{
+
+    font-size:48px;
+    margin:15px 0;
+
+}
+
+.featured-content p{
+
+    color:#ccc;
+    line-height:1.9;
+    margin-bottom:30px;
+
+}
+
+.car-specs{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-bottom:35px;
+
+}
+
+.car-specs div{
+
+    background:#222;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    transition:.4s;
+
+}
+
+.car-specs div:hover{
+
+    background:#ff3131;
+    transform:translateY(-8px);
+
+}
+
+.car-specs h3{
+
+    font-size:28px;
+    margin-bottom:8px;
+
+}
+
+.car-specs p{
+
+    margin:0;
+    color:#fff;
+
+}
+
+.featured-content .btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff3131;
+    color:#fff;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.4s;
+    font-weight:bold;
+
+}
+
+.featured-content .btn:hover{
+
+    background:#fff;
+    color:#111;
+    transform:translateY(-5px);
+
+}
+/*==============================
+      TOP SPEED COMPARISON
+==============================*/
+
+.speed-chart{
+    padding:80px 8%;
+    background:#111;
+    color:#fff;
+}
+
+.speed-chart h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.speed-chart p{
+    text-align:center;
+    color:#ccc;
+    margin-bottom:50px;
+}
+
+.chart{
+    max-width:900px;
+    margin:auto;
+}
+
+.bar{
+    margin-bottom:30px;
+}
+
+.bar span{
+    display:block;
+    margin-bottom:10px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.progress{
+    width:100%;
+    height:30px;
+    background:#2a2a2a;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    line-height:30px;
+    text-align:right;
+    padding-right:15px;
+    color:#fff;
+    font-weight:bold;
+    border-radius:50px;
+    animation:grow 2s ease;
+}
+
+/* Different Widths */
+
+.bugatti{
+    width:100%;
+    background:#ff3131;
+}
+
+.lamborghini{
+    width:72%;
+    background:#ff6b00;
+}
+
+.mclaren{
+    width:71%;
+    background:#ff9900;
+}
+
+.ferrari{
+    width:69%;
+    background:#e60023;
+}
+
+.porsche{
+    width:67%;
+    background:#ffcc00;
+    color:#111;
+}
+
+@keyframes grow{
+
+    from{
+        width:0;
+    }
+
+}
+
+/*====================================
+        VIDEO SECTION
+====================================*/
+
+.brand-video{
+    padding:80px 8%;
+    background:#181818;
+    text-align:center;
+}
+
+.brand-video h2{
+    color:#fff;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.brand-video p{
+    color:#ccc;
+    margin-bottom:40px;
+}
+
+.video-container{
+    max-width:950px;
+    margin:auto;
+}
+
+.video-container iframe{
+    width:100%;
+    height:520px;
+    border:none;
+    border-radius:18px;
+    box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+
+
+/*====================================
+            FUN FACTS
+====================================*/
+
+.fun-facts{
+    padding:80px 8%;
+    background:#0f0f0f;
+    color:#fff;
+    text-align:center;
+}
+
+.fun-facts h2{
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.facts-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.fact-card{
+    background:#1b1b1b;
+    padding:35px 25px;
+    border-radius:15px;
+    transition:.4s;
+    border:1px solid transparent;
+}
+
+.fact-card:hover{
+    transform:translateY(-12px);
+    border-color:#ff3131;
+    box-shadow:0 15px 30px rgba(255,49,49,.25);
+}
+
+.fact-card h3{
+    color:#ff3131;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.fact-card p{
+    color:#ddd;
+    line-height:1.8;
+}
+
+
+/*====================================
+        SECTION ANIMATION
+====================================*/
+
+.hq-card,
+.fact-card,
+.featured-image img{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/*====================================
+            FAQ SECTION
+====================================*/
+
+.faq{
+    padding:80px 8%;
+    background:#111;
+    color:#fff;
+}
+
+.faq h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.faq-item{
+    max-width:900px;
+    margin:20px auto;
+    background:#1c1c1c;
+    border-radius:12px;
+    overflow:hidden;
+    border:1px solid #333;
+}
+
+.faq-question{
+    width:100%;
+    background:none;
+    color:#fff;
+    border:none;
+    padding:22px 25px;
+    font-size:20px;
+    text-align:left;
+    cursor:pointer;
+    position:relative;
+    transition:.4s;
+}
+
+.faq-question:hover{
+    background:#202020;
+    color:#ff3131;
+}
+
+.faq-question::after{
+    content:"+";
+    position:absolute;
+    right:25px;
+    font-size:28px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.faq-question.active::after{
+    content:"−";
+}
+
+.faq-answer{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .5s ease;
+    background:#181818;
+}
+
+.faq-answer p{
+    padding:20px 25px;
+    color:#ccc;
+    line-height:1.8;
+}
+
+
+/*====================================
+        NEWSLETTER
+====================================*/
+
+.newsletter{
+    padding:80px 8%;
+    background:#181818;
+    text-align:center;
+}
+
+.newsletter h2{
+    color:#fff;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.newsletter p{
+    color:#ccc;
+    margin-bottom:35px;
+}
+
+.newsletter form{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.newsletter input{
+    width:380px;
+    max-width:100%;
+    padding:16px 20px;
+    border:none;
+    outline:none;
+    border-radius:50px;
+    font-size:16px;
+}
+
+.newsletter button{
+    padding:16px 35px;
+    border:none;
+    background:#ff3131;
+    color:#fff;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.4s;
+}
+
+.newsletter button:hover{
+    background:#fff;
+    color:#111;
+}
+
+
+/*====================================
+        CTA IMPROVEMENTS
+====================================*/
+
+.cta{
+    padding:90px 8%;
+    text-align:center;
+}
+
+.cta h2{
+    font-size:45px;
+}
+
+.cta p{
+    max-width:700px;
+    margin:20px auto 35px;
+    line-height:1.8;
+}
+
+.cta .btn{
+    transition:.4s;
+}
+
+.cta .btn:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 25px rgba(255,49,49,.4);
+}
+
+
+/*====================================
+        BUTTON ANIMATION
+====================================*/
+
+.btn,
+button{
+    transition:.35s;
+}
+
+.btn:hover,
+button:hover{
+    transform:translateY(-4px);
+}

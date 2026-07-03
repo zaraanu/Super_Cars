@@ -1,0 +1,257 @@
+<!-- register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Cars Registration</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <!-- Top Buttons -->
+    <div class="top-buttons">
+        <button id="themeBtn">🌙 Dark Mode</button>
+
+        <!-- Close Button -->
+        <button class="close-btn" onclick="window.location.href='home.html'">
+            ✖
+        </button>
+    </div>
+
+    <!-- Form Container -->
+    <div class="container">
+
+        <h2>Super Cars Registration Form</h2>
+
+        <form id="registerForm">
+
+            <!-- Full Name -->
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="fullname">
+                <small id="fullnameError"></small>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="email">
+                <small id="emailError"></small>
+            </div>
+
+            <!-- Mobile -->
+            <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="text" id="mobile">
+                <small id="mobileError"></small>
+            </div>
+
+            <!-- Password -->
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="password">
+                <small id="passwordError"></small>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword">
+                <small id="confirmPasswordError"></small>
+            </div>
+
+            <!-- Gender -->
+            <div class="form-group">
+                <label>Gender</label>
+
+                <div class="radio-group">
+
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+
+                </div>
+
+                <small id="genderError"></small>
+            </div>
+
+            <!-- Country -->
+            <div class="form-group">
+                <label>Country</label>
+
+                <select id="country">
+                    <option value="">Select Country</option>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>Japan</option>
+                    <option>Germany</option>
+                    <option>Italy</option>
+                    <option>France</option>
+                    <option>UK</option>
+                </select>
+
+                <small id="countryError"></small>
+            </div>
+
+            <!-- Favourite Super Car -->
+            <div class="form-group">
+
+                <label>Favourite Super Car</label>
+
+                <select id="supercar">
+
+                    <option value="">Select Super Car</option>
+
+                    <option>Ferrari SF90</option>
+                    <option>Lamborghini Aventador</option>
+                    <option>Bugatti Chiron</option>
+                    <option>McLaren 720S</option>
+                    <option>Porsche 911 Turbo S</option>
+                    <option>Aston Martin DBS</option>
+                    <option>Koenigsegg Jesko</option>
+
+                </select>
+
+                <small id="carError"></small>
+
+            </div>
+
+            <!-- Driving Experience -->
+            <div class="form-group">
+
+                <label>Driving Experience</label>
+
+                <select id="experience">
+
+                    <option value="">Select Experience</option>
+
+                    <option>Beginner</option>
+                    <option>1 Year</option>
+                    <option>2 Years</option>
+                    <option>3 Years</option>
+                    <option>5+ Years</option>
+
+                </select>
+
+                <small id="experienceError"></small>
+
+            </div>
+
+            <!-- Profile Photo -->
+            <div class="form-group">
+
+                <label>Profile Photo</label>
+
+                <input type="file" id="photo">
+
+                <small id="photoError"></small>
+
+            </div>
+
+            <!-- Driving License -->
+            <div class="form-group">
+
+                <label>Driving License</label>
+
+                <input type="file" id="license">
+
+                <small id="licenseError"></small>
+
+            </div>
+
+            <!-- Address -->
+            <div class="form-group">
+
+                <label>Address</label>
+
+                <textarea id="address" rows="4"></textarea>
+
+                <small id="addressError"></small>
+
+            </div>
+
+            <!-- Terms -->
+            <div class="form-group terms">
+
+                <input type="checkbox" id="terms">
+
+                <label for="terms">
+                    I accept the Terms and Conditions
+                </label>
+
+                <small id="termsError"></small>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-group">
+
+                <button type="submit">
+                    Register
+                </button>
+
+                <button type="reset">
+                    Reset
+                </button>
+
+                <button type="button" id="showBtn">
+                    Show Data
+                </button>
+
+                <button type="button" id="clearBtn">
+                    Clear Data
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- Data Table -->
+
+    <div class="table-container">
+
+        <h2>Registered Users</h2>
+
+        <table id="dataTable">
+
+            <thead>
+
+                <tr>
+
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Mobile Number</th>
+                    <th>Country</th>
+                    <th>Favourite Super Car</th>
+                    <th>Driving Experience</th>
+                    <th>Address</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableBody">
+
+                <!-- JavaScript will insert rows here -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="sms.js"></script>
+
+</body>
+</html>
